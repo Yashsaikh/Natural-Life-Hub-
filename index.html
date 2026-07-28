@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natural Life Hub - Top 5 Dental Health Products</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    
+    body { 
+      background: linear-gradient(135deg, #e8f4f8 0%, #d4e9f5 100%);
+      color: #1a2a3a; 
+      min-height: 100vh;
+    }
+
+    /* ===== HEADER ===== */
+    header { 
+      background: linear-gradient(135deg, #0a4d8c, #0077b6, #00b4d8);
+      color: white; 
+      padding: 50px 20px 40px;
+      text-align: center; 
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+      animation: rotate 30s linear infinite;
+    }
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    header h1 { 
+      font-size: 36px; 
+      margin-bottom: 10px; 
+      position: relative;
+      z-index: 1;
+      letter-spacing: 1px;
+    }
+    header p { 
+      font-size: 16px; 
+      opacity: 0.9; 
+      position: relative;
+      z-index: 1;
+    }
+    .trust-badge { 
+      background: #ffd700; 
+      color: #0a4d8c;
+      display: inline-block; 
+      padding: 8px 20px; 
+      border-radius: 30px; 
+      font-size: 13px; 
+      margin-top: 12px; 
+      font-weight: bold; 
+      position: relative;
+      z-index: 1;
+      box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+    }
+
+    /* ===== STRENGTHEN YOUR TEETH BANNER ===== */
+    .strength-banner {
+      background: linear-gradient(135deg, #ffd700, #f9a825);
+      color: #0a4d8c;
+      text-align: center;
+      padding: 18px 20px;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      border-radius: 15px;
+      margin-bottom: 25px;
+      box-shadow: 0 6px 25px rgba(255, 215, 0, 0.4);
+      animation: pulse-glow 2s ease-in-out infinite;
+      text-transform: uppercase;
+    }
+    .strength-banner span {
+      background: #0a4d8c;
+      color: #ffd700;
+      padding: 4px 18px;
+      border-radius: 30px;
+      font-size: 18px;
+      margin: 0 8px;
+      display: inline-block;
+    }
+    @keyframes pulse-glow {
+      0% { box-shadow: 0 6px 25px rgba(255, 215, 0, 0.4); }
+      50% { box-shadow: 0 6px 40px rgba(255, 215, 0, 0.7); }
+      100% { box-shadow: 0 6px 25px rgba(255, 215, 0, 0.4); }
+    }
+
+    /* ===== CONTAINER ===== */
+    .container { 
+      max-width: 1000px; 
+      margin: -20px auto 30px;
+      padding: 0 20px; 
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ===== INTRO ===== */
+    .intro { 
+      text-align: center; 
+      margin-bottom: 30px; 
+      background: white;
+      padding: 30px 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+    }
+    .intro h2 { 
+      color: #0a4d8c; 
+      font-size: 32px;
+      margin-bottom: 8px; 
+    }
+    .intro h2 span {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .intro p { 
+      color: #555; 
+      font-size: 17px;
+    }
+    .intro .star-rating {
+      margin-top: 12px;
+      font-size: 22px;
+      color: #ffc107;
+      letter-spacing: 4px;
+    }
+    .intro .sub-text {
+      background: #e8f4f8;
+      display: inline-block;
+      padding: 6px 20px;
+      border-radius: 30px;
+      color: #0077b6;
+      font-weight: 600;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    /* ===== PRODUCT CARDS ===== */
+    .product { 
+      background: white; 
+      border-radius: 20px; 
+      padding: 28px 30px; 
+      margin: 22px 0; 
+      box-shadow: 0 8px 30px rgba(0,0,0,0.07); 
+      border-left: 6px solid #0077b6;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .product:hover { 
+      transform: translateY(-5px) scale(1.01); 
+      box-shadow: 0 15px 45px rgba(0,119,182,0.15);
+      border-left-color: #ffd700;
+    }
+    .product .info {
+      flex: 1 1 60%;
+      min-width: 200px;
+    }
+    .product .info .badge {
+      display: inline-block;
+      background: #e8f4f8;
+      color: #0077b6;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 3px 14px;
+      border-radius: 20px;
+      margin-bottom: 6px;
+    }
+    .product h3 { 
+      color: #0a4d8c; 
+      font-size: 22px; 
+      margin-bottom: 6px; 
+    }
+    .product h3 .rank {
+      background: #0a4d8c;
+      color: white;
+      font-size: 14px;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      display: inline-block;
+      text-align: center;
+      line-height: 30px;
+      margin-right: 8px;
+    }
+    .product p { 
+      color: #555; 
+      line-height: 1.7; 
+      margin-bottom: 0;
+      font-size: 15px;
+    }
+    .product .btn-wrap {
+      flex: 0 0 auto;
+      margin-top: 12px;
+    }
+    .btn { 
+      display: inline-block; 
+      padding: 14px 34px; 
+      background: linear-gradient(135deg, #28a745, #20c997);
+      color: white; 
+      text-decoration: none; 
+      border-radius: 50px; 
+      font-weight: bold; 
+      font-size: 15px; 
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+      letter-spacing: 0.5px;
+    }
+    .btn:hover { 
+      background: linear-gradient(135deg, #1e7e34, #17a2b8);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(40, 167, 69, 0.4);
+    }
+
+    /* alternating border colors */
+    .product:nth-child(2) { border-left-color: #e83e8c; }
+    .product:nth-child(3) { border-left-color: #fd7e14; }
+    .product:nth-child(4) { border-left-color: #6f42c1; }
+    .product:nth-child(5) { border-left-color: #20c997; }
+
+    .product:nth-child(2):hover { border-left-color: #ffd700; }
+    .product:nth-child(3):hover { border-left-color: #ffd700; }
+    .product:nth-child(4):hover { border-left-color: #ffd700; }
+    .product:nth-child(5):hover { border-left-color: #ffd700; }
+
+    /* ===== FOOTER ===== */
+    footer { 
+      background: linear-gradient(135deg, #0a4d8c, #003566);
+      color: white; 
+      text-align: center; 
+      padding: 35px 20px 25px;
+      margin-top: 40px;
+    }
+    footer p { font-size: 18px; margin-bottom: 10px; }
+    .disclaimer { 
+      font-size: 12px; 
+      opacity: 0.75; 
+      max-width: 750px; 
+      margin: auto; 
+      line-height: 1.7; 
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 700px) {
+      header h1 { font-size: 26px; }
+      .intro h2 { font-size: 24px; }
+      .strength-banner { font-size: 16px; padding: 14px 16px; }
+      .strength-banner span { font-size: 14px; padding: 3px 12px; }
+      .product { 
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px 20px;
+      }
+      .product .btn-wrap { 
+        width: 100%;
+        margin-top: 16px;
+      }
+      .btn {
+        width: 100%;
+        text-align: center;
+        padding: 16px;
+      }
+      .product h3 .rank {
+        width: 26px;
+        height: 26px;
+        line-height: 26px;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>🦷 Natural Life Hub</h1>
+    <p>Your Source for Natural Health Information</p>
+    <span class="trust-badge">⭐ In-Depth Product Reviews</span>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <div class="container">
+
+    <!-- STRENGTHEN YOUR TEETH BANNER - USA Language -->
+    <div class="strength-banner">
+      🦷 <span>STRENGTHEN YOUR TEETH</span> 🦷
+      <br style="display: none;" class="mobile-break">
+      <span style="background: transparent; color: #0a4d8c; font-weight: 700; font-size: 16px; padding: 0;">
+        💪 Build Stronger, Healthier Smile Today!
+      </span>
+    </div>
+
+    <!-- INTRO -->
+    <div class="intro">
+      <h2>Top 5 <span>Dental Health</span> Products</h2>
+      <p>Formulated with Natural Ingredients · Popular Customer Choices</p>
+      <div class="star-rating">★★★★★</div>
+      <div class="sub-text">✅ Trusted by 50,000+ Happy Customers</div>
+    </div>
+
+    <!-- PRODUCT 1 -->
+    <div class="product">
+      <div class="info">
+        <span class="badge">⭐ #1 Best Seller</span>
+        <h3><span class="rank">1</span> ProDentim</h3>
+        <p>Advanced oral probiotics to support healthy teeth, strong gums and fresh breath.</p>
+      </div>
+      <div class="btn-wrap">
+        <a href="https://65447klcsbfudo7o59g0xqsk3y.hop.clickbank.net" class="btn" target="_blank">👉 Visit Official Website</a>
+      </div>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product">
+      <div class="info">
+        <span class="badge">🔥 Trending</span>
+        <h3><span class="rank">2</span> DentaBiome</h3>
+        <p>Balances oral microbiome for better gum health and cavity protection.</p>
+      </div>
+      <div class="btn-wrap">
+        <a href="https://9dda1dfrrdg89n91oduzr7u8r6.hop.clickbank.net" class="btn" target="_blank">👉 Visit Official Website</a>
+      </div>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product">
+      <div class="info">
+        <span class="badge">💪 Clinically Studied</span>
+        <h3><span class="rank">3</span> DentalPrime</h3>
+        <p>Fights plaque, bad breath and bleeding gums. Clinically studied ingredients.</p>
+      </div>
+      <div class="btn-wrap">
+        <a href="https://40359finkgnu4030ikx4zawb7y.hop.clickbank.net" class="btn" target="_blank">👉 Visit Official Website</a>
+      </div>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="product">
+      <div class="info">
+        <span class="badge">🌿 100% Natural</span>
+        <h3><span class="rank">4</span> OraDentum</h3>
+        <p>Supports gum repair and tooth enamel strength. 100% natural and non-GMO.</p>
+      </div>
+      <div class="btn-wrap">
+        <a href="https://af246kpjqge26v0lzys1uhxlc9.hop.clickbank.net" class="btn" target="_blank">👉 Visit Official Website</a>
+      </div>
+    </div>
+
+    <!-- PRODUCT 5 -->
+    <div class="product">
+      <div class="info">
+        <span class="badge">✨ Long Term Support</span>
+        <h3><span class="rank">5</span> ProvaDent</h3>
+        <p>Supplement for long term dental health. Fresh breath support.</p>
+      </div>
+      <div class="btn-wrap">
+        <a href="https://52496klkoac0dp1j2n61n9rme0.hop.clickbank.net" class="btn" target="_blank">👉 Visit Official Website</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p><b>🦷 Natural Life Hub</b></p>
+    <div class="disclaimer">
+      <b>Disclaimer:</b> The information provided on this website is for educational purposes only. 
+      Individual results may vary. Always consult with a qualified healthcare provider before using any product.
+    </div>
+  </footer>
+
+</body>
+</html>
